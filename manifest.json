@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "必应壁纸下载器",
+  "short_name": "必应壁纸",
+  "version": "1.0.0",
+  "description": "提取当前 Bing Spotlight 或必应首页的 4K 壁纸，按图片标题保存到指定文件夹。",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsMd9CY7iE1UTP770xbrV/77/khfkDpwMYivySSm7TI6A5K+WcPgB5FMNfqMIUSSED5z0qUB1Kk6X2qWSIxRkps+NvY773KquWc/dxkokoF+0aT7Ne7QuGPMECfNc3anRQWXxaRhhObCuCxhUHEebMf9xeiCs1z3SoKQQuBJef9uzzijvmxK51Rd+pLyuAbFWbbzDBXWOh7LJhP/FJGVBgOTIasGqh19OLqQkO6NSJhi2AOR4lrA4fYQyVfaxqGwbKpT1Qfcyyu9GmwweIsbSg0e86/SSzsgCI7AwJYX4lhLbDhAyr0lvTnIm/a/LBcoLZefXg1yKuK6zQO4/PMlKdwIDAQAB",
+  "icons": {
+    "16": "assets/icon16.png",
+    "32": "assets/icon32.png",
+    "48": "assets/icon48.png",
+    "128": "assets/icon128.png"
+  },
+  "action": {
+    "default_title": "必应壁纸下载器",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "assets/icon16.png",
+      "32": "assets/icon32.png",
+      "48": "assets/icon48.png",
+      "128": "assets/icon128.png"
+    }
+  },
+  "permissions": ["activeTab", "scripting", "storage", "nativeMessaging"],
+  "host_permissions": ["https://*.bing.com/*"],
+  "background": {
+    "service_worker": "src/worker.js",
+    "type": "module"
+  }
+}

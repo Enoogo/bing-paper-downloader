@@ -1,0 +1,18 @@
+必应壁纸下载器 1.0.0  /  Microsoft Edge
+
+1. 把 ZIP 完整解压到固定位置。
+2. 打开 edge://extensions/，开启「开发人员模式」。
+3. 点击「加载解压缩的扩展」，选择本文件和 manifest.json 所在的目录。
+4. 在 Bing Spotlight 或必应首页选中壁纸，点击扩展图标，确认文件名和保存路径，点击「下载壁纸」。
+
+默认文件夹为 D:\Files(D)\Pictures(D)\必应壁纸，可在面板或设置中修改。
+
+首次下载时，请在系统窗口选中对应的文件夹并允许写入。
+Edge 只能核对文件夹名称，请确认盘符和上级路径。授权有效期间可直接下载到同一目录。
+
+若要直接使用输入的绝对路径，可选择运行 windows\Install.cmd 一次。
+它使用系统 .NET Framework 编译本机组件并注册到当前用户的 Edge，无需管理员权限。
+卸载直存组件请运行 windows\Uninstall.cmd。卸载扩展可在 edge://extensions/ 中移除。
+
+项目与图文说明
+https://github.com/Enoogo/bing-paper-downloader

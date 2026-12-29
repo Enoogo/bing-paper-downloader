@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>必应壁纸下载器</title>
+  <link rel="stylesheet" href="src/panel.css">
+  <script type="module" src="src/popup.js"></script>
+</head>
+<body class="popup">
+  <main>
+    <form id="main" novalidate>
+      <label class="field">
+        <span>文件名</span><i aria-hidden="true">image</i>
+        <input id="name" type="text" maxlength="180" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="field">
+        <span>保存路径</span><i aria-hidden="true">folder</i>
+        <input id="path" type="text" autocomplete="off" spellcheck="false">
+      </label>
+      <div class="actions">
+        <button id="download" class="primary" disabled aria-live="polite">
+          <i aria-hidden="true">download</i><span>下载壁纸</span>
+        </button>
+        <button class="circle info" type="button" aria-label="信息"><i aria-hidden="true">info</i></button>
+        <button class="circle" id="settings" type="button" aria-label="设置"><i aria-hidden="true">settings</i></button>
+      </div>
+    </form>
+
+    <form id="preferences" novalidate hidden>
+      <header>
+        <button type="button" class="back" aria-label="返回"><i aria-hidden="true">arrow_back</i></button>
+        <h1>设置</h1>
+        <button type="button" class="info" aria-label="信息"><i aria-hidden="true">info</i></button>
+      </header>
+      <label class="field">
+        <span>默认文件名</span><i aria-hidden="true">image</i>
+        <input id="pattern" type="text" maxlength="180" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="field">
+        <span>默认保存路径</span><i aria-hidden="true">folder</i>
+        <input id="destination" type="text" autocomplete="off" spellcheck="false">
+      </label>
+      <div class="actions">
+        <button type="button" class="text" id="reset">恢复默认</button>
+        <button type="button" class="text" id="forget" hidden>忘记授权</button>
+        <button class="primary"><i aria-hidden="true">check</i>保存</button>
+      </div>
+    </form>
+
+    <section id="about" hidden>
+      <header>
+        <button type="button" class="back" aria-label="返回"><i aria-hidden="true">arrow_back</i></button>
+        <h1>信息</h1>
+        <span class="version">v1.0.0</span>
+      </header>
+      <p class="detail" role="alert" hidden></p>
+      <h2>下载壁纸</h2>
+      <p>在 Bing Spotlight 或必应首页选好壁纸，再打开扩展。只保存尺寸为 3840 × 2160 的 JPEG 原图。</p>
+      <h2>文件名</h2>
+      <p>面板中的名称只用于本次下载。设置中可用 <code>{title}</code> 表示图片标题，<code>{date}</code> 表示当天日期。自动补上 .jpg，重名时依次加上 (1)、(2)。</p>
+      <h2>保存路径</h2>
+      <p>填写 Windows 文件夹的完整路径。第一次下载或更换路径时，按提示选择对应目录并允许写入。Edge 只能核对最后一级目录名，请确认上级目录正确。</p>
+      <p>安装随附的 Windows 直存组件后，可直接按输入路径保存。扩展仅在本机记录设置。</p>
+    </section>
+  </main>
+</body>
+</html>

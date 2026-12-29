@@ -1,0 +1,5 @@
+Material Symbols Rounded — Copyright Google LLC.
+https://developers.google.com/fonts/docs/material_symbols
+Licensed under the Apache License, Version 2.0 (Material-Symbols-LICENSE.txt).
+symbols.ttf is a subset delivered by Google Fonts. The application icon uses
+the landscape glyph on a custom background. No fonts are fetched at runtime.

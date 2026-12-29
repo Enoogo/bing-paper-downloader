@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>必应壁纸 · 文件夹授权</title>
+  <link rel="stylesheet" href="src/panel.css">
+  <script type="module" src="src/folder.js"></script>
+</head>
+<body class="picker">
+  <main>
+    <section id="confirm">
+      <header>
+        <h1>文件夹授权</h1>
+        <button type="button" class="info" aria-label="信息"><i aria-hidden="true">info</i></button>
+      </header>
+      <div class="summary">
+        <div><i aria-hidden="true">image</i><span id="name"></span></div>
+        <div><i aria-hidden="true">folder</i><span id="path"></span></div>
+      </div>
+      <div class="actions">
+        <button class="text" id="cancel">取消</button>
+        <button class="primary" id="choose" disabled aria-live="polite"><i aria-hidden="true">folder_open</i><span>选择文件夹并下载</span></button>
+      </div>
+    </section>
+    <section id="about" hidden>
+      <header>
+        <button type="button" class="back" aria-label="返回"><i aria-hidden="true">arrow_back</i></button>
+        <h1>信息</h1>
+      </header>
+      <p class="detail" role="alert" hidden></p>
+      <p>请在系统窗口中选择面板所示的文件夹并允许写入。Edge 只提供目录名，请自行核对盘符和上级目录。确认后会继续本次下载。</p>
+      <p>授权有效期间，同一路径可直接保存。更换路径、清除授权或权限过期后需要重新选择。</p>
+    </section>
+  </main>
+</body>
+</html>

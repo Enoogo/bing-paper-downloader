@@ -1,0 +1,7 @@
+.work/
+dist/
+node_modules/
+*.pem
+*.crx
+*.exe
+__pycache__/

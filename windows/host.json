@@ -1,0 +1,9 @@
+{
+  "name": "com.enoogo.bing_paper_downloader",
+  "description": "Save a verified Bing 4K JPEG to a local folder",
+  "path": "BingPaperHost.exe",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://idjhkbhajgokfaifcolhobfgcejhbpbk/"
+  ]
+}
